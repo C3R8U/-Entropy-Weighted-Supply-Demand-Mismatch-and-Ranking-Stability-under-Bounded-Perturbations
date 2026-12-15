@@ -1,0 +1,11 @@
+{
+  "cpu": "AMD Ryzen 9 8940HX with Radeon Graphics",
+  "logical_cpus": 32,
+  "architecture": "AMD64",
+  "os": "Windows 11",
+  "compute": "CPU, float64",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2"
+}
